@@ -1,6 +1,36 @@
 {
   "dialogs": [
     {
+      "id": "update_v2_0_0",
+      "title": "الإصدار 2.0.0 متوفر الآن",
+      "message": "تحديث كبير لتطبيق كتاب الهدى: واجهة عصرية جديدة، أداء أسرع، وثبات أعلى للبث الصوتي مع زر إعادة المحاولة.",
+      "imageUrl": null,
+      "buttons": [
+        {
+          "text": "تحميل التحديث",
+          "style": "filled",
+          "action": {
+            "type": "open_url",
+            "value": "https://github.com/kitab-al-huda/kitab-al-huda/releases/latest"
+          }
+        },
+        {
+          "text": "لاحقاً",
+          "style": "text",
+          "action": {
+            "type": "dismiss"
+          }
+        }
+      ],
+      "conditions": {
+        "minVersionCode": 1,
+        "maxVersionCode": 3,
+        "startDate": "2026-12-18",
+        "endDate": null,
+        "showOnce": true
+      }
+    },
+    {
       "id": "welcome_minshawi",
       "title": "مشاري العفاسي متوفر الآن",
       "message": "يمكنك الآن الاستماع إلى تلاوة الشيخ مشاري العفاسي بدون استهلاك بياناتك.",

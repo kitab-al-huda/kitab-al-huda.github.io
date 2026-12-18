@@ -19,6 +19,11 @@
 
 html { scroll-behavior: smooth; }
 
+:where(a:any-link, button):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
 body {
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   background: var(--dark);
@@ -353,6 +358,119 @@ body {
   color: var(--text-dim);
 }
 
+/* ====== What's New (v2.0.0) ====== */
+.whats-new-section {
+  background: var(--dark2);
+  position: relative;
+  overflow: hidden;
+}
+.whats-new-section::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 640px;
+  height: 320px;
+  background: radial-gradient(ellipse at center, var(--gold-glow) 0%, transparent 70%);
+  opacity: 0.45;
+  pointer-events: none;
+}
+.whats-new-section .container {
+  position: relative;
+  z-index: 1;
+}
+.whats-new-header {
+  text-align: center;
+}
+.whats-new-pill {
+  display: inline-block;
+  background: rgba(197, 160, 89, 0.15);
+  color: var(--gold);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  padding: 5px 16px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.whats-new-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.whats-new-card {
+  background: var(--dark);
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  border-top: 3px solid var(--gold);
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: opacity 0.6s ease, transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.whats-new-card:hover,
+.whats-new-card.fade-in.visible:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(197, 160, 89, 0.12);
+}
+.whats-new-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(197, 160, 89, 0.12);
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+.whats-new-card h3 {
+  color: var(--gold-light);
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+.whats-new-card p {
+  font-size: 0.92rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+.whats-new-cta {
+  text-align: center;
+  margin-top: 32px;
+}
+.whats-new-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+.whats-new-link:hover {
+  color: var(--gold-light);
+  background: rgba(197, 160, 89, 0.1);
+}
+
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 769px) {
+    .whats-new-card {
+      grid-row: span 3;
+      display: grid;
+      grid-template-rows: subgrid;
+      align-items: start;
+      row-gap: 12px;
+    }
+  }
+}
+
 /* ====== Features ====== */
 .features-grid {
   display: grid;
@@ -599,6 +717,19 @@ footer {
   transform: translateY(0);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fade-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .whats-new-card:hover,
+  .whats-new-card.fade-in.visible:hover {
+    transform: none;
+  }
+}
+
 /* ====== Responsive ====== */
 @media (max-width: 768px) {
   .hero-grid {
@@ -627,6 +758,10 @@ footer {
   }
   .features-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .whats-new-grid {
+    grid-template-columns: 1fr;
     gap: 16px;
   }
   .steps-grid {
