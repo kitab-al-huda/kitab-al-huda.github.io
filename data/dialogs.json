@@ -1,9 +1,9 @@
 {
   "dialogs": [
     {
-      "id": "update_v2_1_0",
-      "title": "الإصدار 2.1.0 متوفر الآن",
-      "message": "تحديث جديد لكتاب الهدى: 14 قارئاً (منهم ورش عن نافع)، 114 سورة كاملة بملف واحد لكل من العفاسي والمنشاوي بدون رصيد، وتحسين قوائم التشغيل.",
+      "id": "update_v2_2_0",
+      "title": "الإصدار 2.2.0 متوفر الآن",
+      "message": "تحديث جديد لكتاب الهدى: الشيخ ماهر المعيقلي بدون رصيد (114 سورة كاملة) إلى جانب العفاسي والمنشاوي، بحث وتصفية القراء بالرواية، وزر تحديث فوري لقائمة القراء.",
       "imageUrl": null,
       "icon": "update",
       "buttons": [
@@ -25,7 +25,38 @@
       ],
       "conditions": {
         "minVersionCode": 1,
-        "maxVersionCode": 4,
+        "maxVersionCode": 5,
+        "startDate": "2026-12-19",
+        "endDate": null,
+        "showOnce": true
+      }
+    },
+    {
+      "id": "discover_maher_v220",
+      "title": "جديد: ماهر المعيقلي بدون رصيد",
+      "message": "استمع الآن إلى القرآن الكريم كاملاً (114 سورة) بصوت الشيخ ماهر المعيقلي بدون استهلاك رصيد الإنترنت العادي.",
+      "imageUrl": null,
+      "icon": "reciter",
+      "buttons": [
+        {
+          "text": "الاستماع الآن",
+          "style": "filled",
+          "action": {
+            "type": "open_reciter",
+            "value": "5"
+          }
+        },
+        {
+          "text": "إغلاق",
+          "style": "text",
+          "action": {
+            "type": "dismiss"
+          }
+        }
+      ],
+      "conditions": {
+        "minVersionCode": 6,
+        "maxVersionCode": null,
         "startDate": "2026-12-19",
         "endDate": null,
         "showOnce": true
@@ -56,7 +87,7 @@
       ],
       "conditions": {
         "minVersionCode": 5,
-        "maxVersionCode": null,
+        "maxVersionCode": 5,
         "startDate": "2026-12-19",
         "endDate": null,
         "showOnce": true
