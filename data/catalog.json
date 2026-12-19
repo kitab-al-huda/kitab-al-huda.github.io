@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "updatedAt": "2026-12-19",
   "reciters": [
     {
@@ -56,10 +56,10 @@
       "imageUrl": "",
       "description": "إمام وخطيب المسجد الحرام وقارئ متميز",
       "riwaya": "حفص عن عاصم",
-      "isZeroRated": false,
+      "isZeroRated": true,
       "manifestVersion": 1,
-      "zeroRatedManifestUrl": null,
-      "serverUrl": "https://server12.mp3quran.net/maher/",
+      "zeroRatedManifestUrl": "https://kitab-al-huda.github.io/data/zero_rated/maher.json",
+      "serverUrl": null,
       "availableSurahs": "1-114"
     },
     {
