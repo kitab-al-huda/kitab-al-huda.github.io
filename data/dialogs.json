@@ -5,6 +5,7 @@
       "title": "الإصدار 2.1.0 متوفر الآن",
       "message": "تحديث جديد لكتاب الهدى: 14 قارئاً (منهم ورش عن نافع)، 114 سورة كاملة بملف واحد لكل من العفاسي والمنشاوي بدون رصيد، وتحسين قوائم التشغيل.",
       "imageUrl": null,
+      "icon": "update",
       "buttons": [
         {
           "text": "تحميل التحديث",
@@ -25,6 +26,37 @@
       "conditions": {
         "minVersionCode": 1,
         "maxVersionCode": 4,
+        "startDate": "2026-12-19",
+        "endDate": null,
+        "showOnce": true
+      }
+    },
+    {
+      "id": "discover_warsh_v210",
+      "title": "جديد: تلاوات برواية ورش عن نافع",
+      "message": "استمع الآن إلى تلاوة الشيخ عمر القزابري برواية ورش عن نافع (114 سورة كاملة) مباشرة من داخل التطبيق.",
+      "imageUrl": null,
+      "icon": "reciter",
+      "buttons": [
+        {
+          "text": "الاستماع الآن",
+          "style": "filled",
+          "action": {
+            "type": "open_reciter",
+            "value": "10"
+          }
+        },
+        {
+          "text": "إغلاق",
+          "style": "text",
+          "action": {
+            "type": "dismiss"
+          }
+        }
+      ],
+      "conditions": {
+        "minVersionCode": 5,
+        "maxVersionCode": null,
         "startDate": "2026-12-19",
         "endDate": null,
         "showOnce": true
@@ -54,7 +86,7 @@
       ],
       "conditions": {
         "minVersionCode": 1,
-        "maxVersionCode": null,
+        "maxVersionCode": 4,
         "startDate": "2026-06-16",
         "endDate": null,
         "showOnce": true
