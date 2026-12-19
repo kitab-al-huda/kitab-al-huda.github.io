@@ -1,6 +1,6 @@
 {
-  "catalogVersion": 1,
-  "updatedAt": "2026-12-18",
+  "catalogVersion": 2,
+  "updatedAt": "2026-12-19",
   "reciters": [
     {
       "id": 1,
@@ -9,7 +9,7 @@
       "description": "إمام المسجد الكبير في الكويت وقارئ قرآن مشهور",
       "riwaya": "حفص عن عاصم",
       "isZeroRated": true,
-      "manifestVersion": 1,
+      "manifestVersion": 2,
       "zeroRatedManifestUrl": "https://kitab-al-huda.github.io/data/zero_rated/afasy.json",
       "serverUrl": null,
       "availableSurahs": "1-114"
@@ -69,10 +69,10 @@
       "description": "من أشهر قراء القرآن في مصر والعالم الإسلامي - الإذاعة المصرية",
       "riwaya": "حفص عن عاصم",
       "isZeroRated": true,
-      "manifestVersion": 1,
+      "manifestVersion": 2,
       "zeroRatedManifestUrl": "https://kitab-al-huda.github.io/data/zero_rated/minshawi.json",
       "serverUrl": null,
-      "availableSurahs": "1-83,85-105"
+      "availableSurahs": "1-114"
     },
     {
       "id": 7,
