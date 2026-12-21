@@ -7,7 +7,11 @@
   <meta name="description" content="تطبيق إسلامي مجاني للاستماع إلى القرآن الكريم بأصوات أشهر القراء. بدون حزمة بيانات، بدون إعلانات، بدون تسجيل.">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap">
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/hero.css">
 
   <!-- Open Graph -->
   <meta property="og:title" content="كتاب الهدى — القرآن الكريم بدون إنترنت">
@@ -50,25 +54,55 @@
         <img src="assets/icon.svg" alt="كتاب الهدى">
         <span>كتاب الهدى</span>
       </div>
-      <a href="#download" class="btn btn-sm nav-cta">⬇️ تحميل مجاني</a>
+      <a href="#download" class="btn btn-sm nav-cta"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> تحميل مجاني</a>
     </div>
   </nav>
 
   <!-- ====== Hero ====== -->
   <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-pattern"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-grain"></div>
+    </div>
+
     <div class="container hero-grid">
-      <div class="hero-content fade-in">
-        <div class="hero-badge">🆓 مجاني بالكامل • الإصدار 2.3.0</div>
-        <h1>القرآن الكريم بدون إنترنت<br>بدون إعلانات <span class="gold-text">وبدون حساب</span></h1>
-        <p class="hero-subtitle">
+      <div class="hero-content">
+        <div class="hero-badge reveal" style="--d:0">
+          <span class="badge-star" aria-hidden="true"></span>
+          مجاني بالكامل <span class="badge-sep">•</span> الإصدار 2.3.0
+        </div>
+
+        <h1 class="reveal" style="--d:1">
+          <span class="h1-line">القرآن الكريم بدون إنترنت</span>
+          <span class="h1-line">بدون إعلانات <em class="gold-ink">وبدون حساب</em></span>
+        </h1>
+
+        <div class="ornament reveal" style="--d:2" aria-hidden="true">
+          <svg viewBox="0 0 220 20" fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M0 10H92M128 10H220"/>
+            <path d="M110 1l3.6 5.4L120 10l-6.4 3.6L110 19l-3.6-5.4L100 10l6.4-3.6z" fill="currentColor" stroke="none"/>
+            <circle cx="96" cy="10" r="1.8" fill="currentColor" stroke="none"/>
+            <circle cx="124" cy="10" r="1.8" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+
+        <p class="hero-subtitle reveal" style="--d:3">
           تطبيق واحد يتيح لك الاستماع لأشهر القراء <strong>بدون استهلاك رصيد الإنترنت</strong>.
           صمم خصيصاً لأصحاب باقات التواصل الاجتماعي.
         </p>
-        <div class="hero-cta">
-          <a href="#download" class="btn btn-lg">📥 حمل التطبيق الآن — مجاناً</a>
-          <p class="btn-caption">📱 قيد النشر على Google Play — متاح الآن عبر GitHub</p>
+
+        <div class="hero-cta reveal" style="--d:4">
+          <a href="#download" class="btn btn-lg btn-illuminated">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>
+            </svg>
+            حمل التطبيق الآن — مجاناً
+          </a>
+          <p class="btn-caption">قيد النشر على Google Play — متاح الآن عبر GitHub</p>
         </div>
-        <div class="hero-stats">
+
+        <div class="hero-stats reveal" style="--d:5">
           <div class="stat-item">
             <span class="stat-num">١٤</span>
             <span class="stat-label">قارئاً</span>
@@ -87,22 +121,44 @@
           </div>
         </div>
       </div>
-      <div class="hero-mockup fade-in">
-        <div class="phone-mockup">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <div class="mockup-player">
-              <div class="mockup-header">الآن : سورة مريم</div>
-              <div class="mockup-reciter">محمد صديق المنشاوي</div>
-              <div class="mockup-wave">
-                <span></span><span></span><span></span><span></span><span></span>
-                <span></span><span></span><span></span><span></span><span></span>
-              </div>
-              <div class="mockup-controls">
-                <span>⏮</span><span>▶️</span><span>⏭</span>
-              </div>
-            </div>
-          </div>
+
+      <div class="hero-mockup reveal" style="--d:2">
+        <svg class="rosette" viewBox="-250 -250 500 500" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle r="244"/>
+          <circle r="234" stroke-dasharray="2 6"/>
+          <rect x="-170" y="-170" width="340" height="340"/>
+          <rect x="-170" y="-170" width="340" height="340" transform="rotate(45)"/>
+          <rect x="-120" y="-120" width="240" height="240" transform="rotate(22.5)"/>
+          <rect x="-120" y="-120" width="240" height="240" transform="rotate(67.5)"/>
+          <circle r="118"/>
+          <g stroke-opacity="0.6">
+            <path d="M0-118V-234"/><path d="M0-118V-234" transform="rotate(45)"/>
+            <path d="M0-118V-234" transform="rotate(90)"/><path d="M0-118V-234" transform="rotate(135)"/>
+            <path d="M0-118V-234" transform="rotate(180)"/><path d="M0-118V-234" transform="rotate(225)"/>
+            <path d="M0-118V-234" transform="rotate(270)"/><path d="M0-118V-234" transform="rotate(315)"/>
+          </g>
+          <circle r="60" stroke-opacity="0.6"/>
+        </svg>
+
+        <div class="device device-back" aria-hidden="true">
+          <picture>
+            <source type="image/webp" srcset="assets/screenshots/screenshot-home-400w.webp 400w, assets/screenshots/screenshot-home-800w.webp 800w" sizes="220px">
+            <img src="assets/screenshots/screenshot-home-400w.jpg" alt="" width="400" height="888">
+          </picture>
+        </div>
+
+        <div class="device device-front">
+          <picture>
+            <source type="image/webp" srcset="assets/screenshots/screenshot-player-400w.webp 400w, assets/screenshots/screenshot-player-800w.webp 800w" sizes="260px">
+            <img src="assets/screenshots/screenshot-player-400w.jpg" alt="شاشة مشغل الصوت في تطبيق كتاب الهدى" width="400" height="888" fetchpriority="high">
+          </picture>
+        </div>
+
+        <div class="hero-chip">
+          <span class="chip-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20v-3M9 20v-7M14 20V9M19 20V4"/></svg>
+          </span>
+          <span class="chip-text"><b>بدون رصيد إنترنت</b><small>عبر باقة التواصل الاجتماعي</small></span>
         </div>
       </div>
     </div>
@@ -113,19 +169,19 @@
     <div class="container">
       <div class="trust-grid">
         <div class="trust-item">
-          <span class="trust-icon">🆓</span>
+          <span class="trust-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
           <span>مجاني بالكامل<br><small>لا يوجد اشتراكات</small></span>
         </div>
         <div class="trust-item">
-          <span class="trust-icon">📶</span>
+          <span class="trust-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20v-3M9 20v-7M14 20V9M19 20V4"/></svg></span>
           <span>بدون رصيد<br><small>للتواصل الاجتماعي</small></span>
         </div>
         <div class="trust-item">
-          <span class="trust-icon">🔒</span>
+          <span class="trust-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
           <span>خصوصية تامة<br><small>لا نجمّع بياناتك</small></span>
         </div>
         <div class="trust-item">
-          <span class="trust-icon">🚫</span>
+          <span class="trust-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span>
           <span>بدون إعلانات<br><small>تجربة نقية</small></span>
         </div>
       </div>
@@ -141,20 +197,20 @@
         <div class="compare-card compare-other">
           <h3>التطبيقات الأخرى</h3>
           <ul>
-            <li>❌ تحتاج رصيد إنترنت عادي</li>
-            <li>❌ إعلانات مزعجة</li>
-            <li>❌ تطلب تسجيل حساب</li>
-            <li>❌ تستهلك باقة البيانات</li>
+            <li>تحتاج رصيد إنترنت عادي</li>
+            <li>إعلانات مزعجة</li>
+            <li>تطلب تسجيل حساب</li>
+            <li>تستهلك باقة البيانات</li>
           </ul>
         </div>
         <div class="compare-card compare-us">
           <div class="compare-badge">الأفضل</div>
-          <h3>📖 كتاب الهدى</h3>
+          <h3>كتاب الهدى</h3>
           <ul>
-            <li>✅ يشغل على باقات التواصل الاجتماعي</li>
-            <li>✅ بدون إعلانات نهائياً</li>
-            <li>✅ بدون تسجيل أو حساب</li>
-            <li>✅ لا يستهلك رصيدك العادي</li>
+            <li>يشغل على باقات التواصل الاجتماعي</li>
+            <li>بدون إعلانات نهائياً</li>
+            <li>بدون تسجيل أو حساب</li>
+            <li>لا يستهلك رصيدك العادي</li>
           </ul>
         </div>
       </div>
@@ -165,23 +221,23 @@
   <section class="section whats-new-section" id="whats-new">
     <div class="container">
       <div class="whats-new-header">
-        <span class="whats-new-pill">✨ تحديث جديد • <span lang="en" dir="ltr">v2.3.0</span></span>
+        <span class="whats-new-pill">تحديث جديد • <span lang="en" dir="ltr">v2.3.0</span></span>
         <h2 class="section-title">ما الجديد في الإصدار 2.3.0</h2>
         <p class="section-desc">تحميل السور للاستماع بدون إنترنت، إدارة متكاملة للتخزين وخيار الواي فاي فقط، وأيقونة جديدة للتطبيق</p>
       </div>
       <div class="whats-new-grid">
         <article class="whats-new-card fade-in">
-          <div class="whats-new-icon" aria-hidden="true">⬇️</div>
+          <div class="whats-new-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div>
           <h3>التحميل للاستماع بدون إنترنت</h3>
           <p>حمّل أي سورة من قائمة النقاط الثلاث (⋮) أو من المشغل، أو حمّل تلاوات قارئ كامل أو قائمة تشغيل بالكامل للاستماع في أي وقت بدون إنترنت — سواء للقراء «بدون رصيد» أو العاديين.</p>
         </article>
         <article class="whats-new-card fade-in">
-          <div class="whats-new-icon" aria-hidden="true">📂</div>
+          <div class="whats-new-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
           <h3>إدارة التحميلات وخيار الواي فاي فقط</h3>
           <p>تبويب «التحميلات» الجديد يعرض السور المحمّلة مرتبة حسب القارئ مع المساحة المستخدمة وحذف مرن، بالإضافة إلى خيار «التحميل عبر الواي فاي فقط» في الإعدادات.</p>
         </article>
         <article class="whats-new-card fade-in">
-          <div class="whats-new-icon" aria-hidden="true">✨</div>
+          <div class="whats-new-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></div>
           <h3>هوية بصرية جديدة وأداء محسّن</h3>
           <p>تصميم أيقونة متجهية جديدة مستوحاة من المصحف المفتوح وموجات التلاوة مع دعم الأيقونة الأحادية في Android 13+، وتحسينات كبيرة في الثبات والسرعة.</p>
         </article>
@@ -204,32 +260,32 @@
       <p class="section-desc">كل ما تحتاجه في تطبيق واحد — مجاناً</p>
       <div class="features-grid">
         <div class="feature-card fade-in">
-          <div class="feature-icon">🎧</div>
+          <div class="feature-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg></div>
           <h3>استماع بدون إنترنت</h3>
           <p>بث مباشر بدون استهلاك رصيد الإنترنت العادي. يعمل مع باقات التواصل الاجتماعي حصراً.</p>
         </div>
         <div class="feature-card fade-in">
-          <div class="feature-icon">🎙️</div>
+          <div class="feature-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg></div>
           <h3>١٤ قارئاً مميزاً</h3>
           <p>اختر القارئ الذي تحب بروايتي حفص وورش — العفاسي، المعيقلي، المنشاوي، الحصري، عبد الباسط، القزابري، وغيرهم.</p>
         </div>
         <div class="feature-card fade-in">
-          <div class="feature-icon">📋</div>
+          <div class="feature-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></div>
           <h3>قوائم تشغيل</h3>
           <p>أنشئ قوائمك الخاصة ورتب السور حسب رغبتك. احفظ سورك المفضلة.</p>
         </div>
         <div class="feature-card fade-in">
-          <div class="feature-icon">🌙</div>
+          <div class="feature-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></div>
           <h3>مؤقت النوم</h3>
           <p>نم والقرآن يقرأ. إيقاف تلقائي بعد الوقت الذي تحدده — هدوء تام.</p>
         </div>
         <div class="feature-card fade-in">
-          <div class="feature-icon">🔍</div>
+          <div class="feature-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
           <h3>بحث ذكي</h3>
           <p>ابحث عن أي سورة بسرعة — حتى بالتشكيل أو بدونه. نتائج فورية.</p>
         </div>
         <div class="feature-card fade-in">
-          <div class="feature-icon">🕌</div>
+          <div class="feature-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5M8 7h8M8 11h5"/></svg></div>
           <h3>حديث اليوم</h3>
           <p>بطاقات يومية من الأحاديث النبوية لتغذية روحك كل يوم.</p>
         </div>
@@ -247,99 +303,83 @@
       <div class="carousel" id="carousel">
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-playlist.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-playlist.jpg"
                    alt="قائمة تشغيل" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">▶️ قائمة تشغيل</p>
+          <p class="slide-label">قائمة تشغيل</p>
         </div>
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-settings.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-settings.jpg"
                    alt="إعدادات التطبيق" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">⚙️ إعدادات التطبيق</p>
+          <p class="slide-label">إعدادات التطبيق</p>
         </div>
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-home.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-home.jpg"
                    alt="الشاشة الرئيسية" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">🏠 الشاشة الرئيسية</p>
+          <p class="slide-label">الشاشة الرئيسية</p>
         </div>
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-about.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-about.jpg"
                    alt="حول التطبيق" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">ℹ️ حول التطبيق</p>
+          <p class="slide-label">حول التطبيق</p>
         </div>
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-player.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-player.jpg"
                    alt="مشغل الصوت" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">🎧 مشغل الصوت</p>
+          <p class="slide-label">مشغل الصوت</p>
         </div>
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-sura-list.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-sura-list.jpg"
                    alt="قائمة السور" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">📖 قائمة السور</p>
+          <p class="slide-label">قائمة السور</p>
         </div>
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-reciter.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-reciter.jpg"
                    alt="اختيار القارئ" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">🎙️ اختيار القارئ</p>
+          <p class="slide-label">اختيار القارئ</p>
         </div>
         <div class="carousel-slide">
           <div class="phone-frame">
-            <div class="phone-frame-notch"></div>
             <picture>
               <source srcset="assets/screenshots/screenshot-discover.webp" type="image/webp">
               <img src="assets/screenshots/screenshot-discover.jpg"
                    alt="استكشاف القراء" loading="lazy">
             </picture>
-            <div class="phone-frame-home"></div>
           </div>
-          <p class="slide-label">🔍 استكشاف القراء</p>
+          <p class="slide-label">استكشاف القراء</p>
         </div>
       </div>
       <button class="carousel-btn carousel-prev" aria-label="السابق">‹</button>
@@ -391,21 +431,21 @@
       <p class="section-desc">الآلاف يستمعون يومياً عبر التطبيق</p>
       <div class="testimonials-grid">
         <div class="testimonial-card fade-in">
-          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-stars" role="img" aria-label="٥ نجوم">★★★★★</div>
           <p class="testimonial-text">"والله تطبيق رائع، صار عندي قرآن في جيبي حتى وأنا خارج من غير ما يخلص رصيدي. بارك الله فيكم"</p>
           <div class="testimonial-author">
             <span class="author-name">— أحمد من الدار البيضاء</span>
           </div>
         </div>
         <div class="testimonial-card fade-in">
-          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-stars" role="img" aria-label="٥ نجوم">★★★★★</div>
           <p class="testimonial-text">"أخيراً تطبيق قرآن شغال على باقة التمام. كنت نحتاج هاد الحاجة بزاف. جربتو وماشي كاين مشكل"</p>
           <div class="testimonial-author">
             <span class="author-name">— سعيد من فاس</span>
           </div>
         </div>
         <div class="testimonial-card fade-in">
-          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-stars" role="img" aria-label="٥ نجوم">★★★★★</div>
           <p class="testimonial-text">"نظيف، بدون إعلانات، والصوت واضح. أحسنتوا صنعاً. جعلها الله في ميزان حسناتكم"</p>
           <div class="testimonial-author">
             <span class="author-name">— أبو عبد الله من مراكش</span>
@@ -425,39 +465,39 @@
           <!-- TODO: Quand l'app est publiée sur Play Store, mettre à jour ce bloc :
                1. class="btn btn-lg btn-muted" → class="btn btn-lg btn-gold"
                2. href="#" → href="https://play.google.com/store/apps/details?id=com.alfred.kitabalhuda"
-               3. badge "📱 قيد النشر" → "📱 متاح على Google Play"
+               3. badge "قيد النشر" → "متاح على Google Play"
                4. caption "سيتم النشر قريباً" → "متوفر الآن على Google Play"
           -->
           <div class="download-card fade-in">
-            <div class="download-badge">📱 قيد النشر</div>
+            <div class="download-badge">قيد النشر</div>
             <a href="#"
                class="btn btn-lg btn-muted"
                id="playStoreLink"
                aria-label="متجر Google Play — قيد النشر">
-              📥 متجر Google Play
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5l13 8.5-13 8.5z"/></svg> متجر Google Play
             </a>
             <p class="btn-caption" id="playStoreCaption">سيتم النشر قريباً في المتجر</p>
           </div>
           <!-- 2. GitHub Releases — متاح الآن -->
           <div class="download-card fade-in">
-            <div class="download-badge">💻 مفتوح المصدر</div>
+            <div class="download-badge">مفتوح المصدر</div>
             <a href="https://github.com/kitab-al-huda/kitab-al-huda/releases/latest"
                class="btn btn-lg btn-outline"
                target="_blank"
                rel="noopener noreferrer">
-              📦 GitHub Releases
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg> GitHub Releases
             </a>
             <p class="btn-caption">اطلع على الإصدارات واختر APK/AAB</p>
           </div>
           <!-- 3. Direct APK — lien dynamique via GitHub API -->
-          <div class="download-card fade-in">
-            <div class="download-badge">⬇️ تحميل مباشر</div>
+          <div class="download-card download-card-featured fade-in">
+            <div class="download-badge">تحميل مباشر</div>
             <a href="https://github.com/kitab-al-huda/kitab-al-huda/releases/latest"
                class="btn btn-lg btn-gold"
                id="directApkLink"
                target="_blank"
                rel="noopener noreferrer">
-              📲 تحميل APK
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg> تحميل APK
             </a>
             <p class="btn-caption" id="apkCaption">جلب أحدث إصدار...</p>
           </div>
@@ -495,7 +535,7 @@
           <h4>المساهمون</h4>
           <p>R. Elarfaoui</p>
           <p>M. Arkhis</p>
-          <p>H. Aknaw</p>
+          <p>H. Agnaou</p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -505,194 +545,6 @@
     </div>
   </footer>
 
-  <!-- ====== Sticky Bottom CTA ====== -->
-  <div class="bottom-bar" id="bottomBar">
-    <div class="bottom-bar-inner">
-      <div class="bottom-bar-text">
-        <strong>📖 كتاب الهدى</strong>
-        <span>مجاني — بدون إعلانات — بدون رصيد</span>
-      </div>
-      <a href="#download" class="btn btn-sm">📥 حمل مجاناً</a>
-    </div>
-  </div>
-
-  <!-- ====== Scroll Animations ====== -->
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1 });
-
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-    // Bottom bar + nav appear on scroll
-    const bottomBar = document.getElementById('bottomBar');
-    const stickyNav = document.getElementById('stickyNav');
-    window.addEventListener('scroll', () => {
-      const currentScroll = window.scrollY;
-      if (currentScroll > 400) {
-        bottomBar.classList.add('visible');
-        stickyNav.classList.add('visible');
-      } else {
-        bottomBar.classList.remove('visible');
-        stickyNav.classList.remove('visible');
-      }
-    });
-
-    // ====== Carousel ======
-    const carousel = document.getElementById('carousel');
-    const prevBtn = document.querySelector('.carousel-prev');
-    const nextBtn = document.querySelector('.carousel-next');
-    const dotsContainer = document.getElementById('carouselDots');
-    const slides = carousel.querySelectorAll('.carousel-slide');
-    let currentIndex = 0;
-
-    slides.forEach((_, i) => {
-      const dot = document.createElement('button');
-      dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-      dot.setAttribute('aria-label', 'الشريحة ' + (i + 1));
-      dot.addEventListener('click', () => goToSlide(i));
-      dotsContainer.appendChild(dot);
-    });
-
-    function goToSlide(index) {
-      currentIndex = Math.max(0, Math.min(index, slides.length - 1));
-      carousel.scrollTo({
-        left: slides[currentIndex].offsetLeft - carousel.offsetLeft,
-        behavior: 'smooth'
-      });
-      dotsContainer.querySelectorAll('.carousel-dot').forEach((d, i) => {
-        d.classList.toggle('active', i === currentIndex);
-      });
-    }
-
-    function updateDotsFromScroll() {
-      const center = carousel.scrollLeft + carousel.offsetWidth / 2;
-      let closest = 0;
-      let minDist = Infinity;
-      slides.forEach((slide, i) => {
-        const dist = Math.abs(slide.offsetLeft + slide.offsetWidth / 2 - carousel.offsetLeft - center);
-        if (dist < minDist) { minDist = dist; closest = i; }
-      });
-      if (closest !== currentIndex) {
-        currentIndex = closest;
-        dotsContainer.querySelectorAll('.carousel-dot').forEach((d, i) => {
-          d.classList.toggle('active', i === currentIndex);
-        });
-      }
-    }
-
-    let scrollTimeout;
-    carousel.addEventListener('scroll', () => {
-      clearTimeout(scrollTimeout);
-      scrollTimeout = setTimeout(updateDotsFromScroll, 80);
-    });
-
-    prevBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
-    nextBtn.addEventListener('click', () => goToSlide(currentIndex + 1));
-
-    // Keyboard nav for carousel
-    carousel.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight') goToSlide(currentIndex + 1);
-      if (e.key === 'ArrowLeft') goToSlide(currentIndex - 1);
-    });
-
-    // ====== Lightbox ======
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightboxImg');
-    const lightboxCaption = document.getElementById('lightboxCaption');
-    let lbIndex = 0;
-
-    document.querySelectorAll('.phone-frame img').forEach((img, i) => {
-      img.addEventListener('click', () => openLightbox(i));
-      img.setAttribute('tabindex', '0');
-      img.setAttribute('role', 'button');
-      img.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') openLightbox(i);
-      });
-    });
-
-    function openLightbox(index) {
-      lbIndex = index;
-      const slide = slides[index];
-      const img = slide.querySelector('img');
-      const label = slide.querySelector('.slide-label');
-      lightboxImg.src = img.getAttribute('src').replace('.jpg', '-1200w.jpg');
-      lightboxCaption.textContent = label ? label.textContent : '';
-      lightbox.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeLightbox() {
-      lightbox.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    function navigateLightbox(dir) {
-      lbIndex = (lbIndex + dir + slides.length) % slides.length;
-      openLightbox(lbIndex);
-    }
-
-    document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
-    document.querySelector('.lightbox-prev').addEventListener('click', () => navigateLightbox(-1));
-    document.querySelector('.lightbox-next').addEventListener('click', () => navigateLightbox(1));
-
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) closeLightbox();
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (!lightbox.classList.contains('open')) return;
-      if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowLeft') navigateLightbox(-1);
-      if (e.key === 'ArrowRight') navigateLightbox(1);
-    });
-
-    // ====== GitHub API: fetch latest release APK ======
-    (function fetchLatestApk() {
-      const apkLink = document.getElementById('directApkLink');
-      const apkCaption = document.getElementById('apkCaption');
-      const fallbackUrl = 'https://github.com/kitab-al-huda/kitab-al-huda/releases/latest';
-      if (!apkLink || !apkCaption) return;
-
-      function formatFileSize(bytes) {
-        if (typeof bytes !== 'number' || !Number.isFinite(bytes) || bytes <= 0) return '';
-        if (bytes >= 1024 * 1024) return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
-        if (bytes >= 1024) return Math.round(bytes / 1024) + ' KB';
-        return bytes + ' B';
-      }
-
-      fetch('https://api.github.com/repos/kitab-al-huda/kitab-al-huda/releases/latest')
-        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-        .then(data => {
-          const assets = data.assets || [];
-          let apk = null;
-          for (let i = 0; i < assets.length; i++) {
-            if (typeof assets[i].name === 'string' && assets[i].name.endsWith('.apk')) {
-              apk = assets[i];
-              break;
-            }
-          }
-          if (apk && apk.browser_download_url) {
-            apkLink.href = apk.browser_download_url;
-            const tag = data.tag_name || 'متاح';
-            const sizeLabel = formatFileSize(apk.size);
-            apkCaption.textContent = sizeLabel
-              ? 'آخر إصدار: ' + tag + ' (' + sizeLabel + ')'
-              : 'آخر إصدار: ' + tag;
-          } else {
-            throw new Error('No .apk in latest release');
-          }
-        })
-        .catch(err => {
-          console.warn('GitHub API fallback:', err.message);
-          apkLink.href = fallbackUrl;
-          apkCaption.textContent = 'انتقل إلى صفحة الإصدارات ⬅️';
-        });
-    })();
-  </script>
+  <script src="assets/app.js" defer></script>
 </body>
 </html>
